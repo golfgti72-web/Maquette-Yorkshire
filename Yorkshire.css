@@ -1,0 +1,204 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: "Caveat";
+    src: url(/Font/Caveat-Regular.ttf);
+    
+}
+
+@font-face {
+    font-family: "Montserrat";
+    src: url(/Font/Montserrat-Regular.ttf);
+
+}
+
+/* Couleurs :
+#4d3566
+#916fae
+#ece7f1
+#b17f4a
+#383838 */
+
+header{
+    text-align: center;
+}
+
+
+nav {
+    height: 100px;
+}
+/* ----BARRE DE NAVIGATION---- */
+ul{
+    background-image: url("./images/LOGO_YORKSHIRE_BLANC.png");
+    background-repeat: no-repeat;
+    font-family: "Montserrat";
+    list-style: none;
+    display: flex;
+    justify-content:flex-end;
+    align-items:center;
+    gap: 2rem;
+    height: 100%;
+    background-color:#4d3566 ;
+    color:#ece7f1 ;
+}
+
+
+
+nav ul li a {
+    text-decoration:  none;
+}
+/* ----BARRE DE NAVIGATION--- */
+
+
+.welcome{
+
+    background-image: url(/html-css/Maquette-Yorkshire/images/chien-yorkshire-course-herbe.jpg);
+    background-position: center;
+
+    height: 50vh;
+    width: 100vw;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+
+    font-size: 1.2rem;
+    font-family: "Montserrat";
+    color: #ece7f1;
+}
+
+h1{
+    margin-left: 200px;
+}
+
+h2{
+    font-family: "Caveat";
+    padding: 12px;
+    /* color: #4d3566; */
+    font-size: 2.5rem;
+}
+
+p{
+    font-family: "Montserrat";
+    
+}
+.presentation{
+    
+    height: 30vh;
+    text-align: center;
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.interview{
+
+    background-color:#916fae ;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    height: 45vh;
+}
+
+.interview_image{
+
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.interview_image img { 
+
+    width: 25%;
+}  
+.interview_text{
+    width: 25%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: justify;
+    
+
+}
+
+input{
+    
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border-radius: 25px;
+    color: #ece7f1;
+    padding: 10px;
+    background-color: #b17f4a;
+    border:0px solid #b17f4a;
+    
+}
+
+.backgrd{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+}
+
+
+.backgrd-2{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.backgrd_image-2{
+    background-color: #b17f4a;
+    height: 18vh ;
+    width:100vw ;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: justify;
+    color: #ece7f1;
+    font-size: 2rem;
+}
+
+.service{
+    
+    height: 45vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ece7f1;
+    gap: 10%;
+    
+}
+
+.service img{
+    height: 180px;
+    border-radius: 50%;
+    border: 8px solid #916fae;
+}
+
+.service input{
+    background-color:#4d3566 ;
+    text-align: center;
+
+}
+
+.end_main{
+
+    width:100vw;
+    
+}
+
